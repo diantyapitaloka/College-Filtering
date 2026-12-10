@@ -9,7 +9,7 @@
 - Inverse Filtering for Outliers: Instead of selecting who to include, you can use a negation from operator to the filter out to specific college that might distort your findings. Removing dominant flagship institutions or extreme outliers helps you focus on a more homogenous and comparable group of schools.
 - Automated Data Validation: Implementing automated assertion checks right after the filtering step guarantees and also that the row count of the subset and also we should to aligns with more expectations. If the resulting data frame is unexpectedly empty or overly massive, the system can halt before generating flawed to the report.
 - Temporal Filtering: Incorporating a time-based constraint allows you to isolate college alliance data from specific academic years or application cycles. Hence, this temporal dimension prevents older, irrelevant institutional data from skewing your current analysis.
-- This method is much cleaner than chaining multiple OR statements together. It streamlines your code and makes it significantly easier for others to read.
+- This method is much cleaner than chaining multiple OR statements together. It streamlines your code and makes it significantly easier for others to read the case.
 - Naming your vector clearly helps document the specific purpose of the filter. It allows future users to understand exactly which group of colleges is being analyzed.
 - You apply the logical results to the data frame index to created a subset. This process ensures that only the colleges belonging to your specified alliances remain.
 - Dynamic Data Auditing: It is helpful to check the unique values in your column first to ensure your input list accounts for all possible variations of a college name.
